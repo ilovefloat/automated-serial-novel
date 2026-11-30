@@ -1,11 +1,11 @@
 {
-  "last_success_episode": 106,
-  "last_success_at": "2026-11-22T17:27:37+00:00",
-  "episode_path": "docs/episodes/106.md",
-  "title": "덤불 틈새",
-  "published_url": "https://novelpia.com/viewer/6355186",
-  "publish_status": "failed",
-  "last_error_code": "NOVELPIA_SUBMIT_FAILED",
+  "last_success_episode": 114,
+  "last_success_at": "2026-11-30T22:58:43+00:00",
+  "episode_path": "docs/episodes/114.md",
+  "title": "틈새의 문장",
+  "published_url": "https://novelpia.com/viewer/6385790",
+  "publish_status": "published",
+  "last_error_code": "",
   "session_refresh_status": "updated",
   "published_episodes": [
     1,
@@ -110,7 +110,8 @@
     103,
     104,
     105,
-    106
+    106,
+    114
   ],
   "unknown_result_episodes": []
 }
