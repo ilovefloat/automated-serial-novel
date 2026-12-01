@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T22:56:05.836246+00:00",
+  "checked_at": "2026-12-01T21:31:44.355262+00:00",
   "models": [
     {
       "name": "antigravity-preview-05-2026",
@@ -641,9 +641,7 @@
     {
       "name": "genie-4",
       "display_name": "Genie 4",
-      "supported_actions": [
-        "bidiGenerateContent"
-      ],
+      "supported_actions": [],
       "input_token_limit": 1048576,
       "output_token_limit": 65536
     },
@@ -1471,9 +1469,7 @@
     {
       "name": "genie-4",
       "display_name": "Genie 4",
-      "supported_actions": [
-        "bidiGenerateContent"
-      ],
+      "supported_actions": [],
       "input_token_limit": 1048576,
       "output_token_limit": 65536
     },
