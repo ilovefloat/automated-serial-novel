@@ -1,9 +1,9 @@
 {
-  "last_success_episode": 114,
-  "last_success_at": "2026-11-30T22:58:43+00:00",
-  "episode_path": "docs/episodes/114.md",
-  "title": "틈새의 문장",
-  "published_url": "https://novelpia.com/viewer/6385790",
+  "last_success_episode": 115,
+  "last_success_at": "2026-12-01T21:45:01+00:00",
+  "episode_path": "docs/episodes/115.md",
+  "title": "둑길 아래 둔덕",
+  "published_url": "https://novelpia.com/viewer/6390399",
   "publish_status": "published",
   "last_error_code": "",
   "session_refresh_status": "updated",
@@ -111,7 +111,8 @@
     104,
     105,
     106,
-    114
+    114,
+    115
   ],
   "unknown_result_episodes": []
 }
