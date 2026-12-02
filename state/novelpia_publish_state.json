@@ -1,9 +1,9 @@
 {
-  "last_success_episode": 115,
-  "last_success_at": "2026-12-01T21:45:01+00:00",
-  "episode_path": "docs/episodes/115.md",
-  "title": "둑길 아래 둔덕",
-  "published_url": "https://novelpia.com/viewer/6390399",
+  "last_success_episode": 116,
+  "last_success_at": "2026-12-02T17:53:41+00:00",
+  "episode_path": "docs/episodes/116.md",
+  "title": "둔덕의 그늘",
+  "published_url": "https://novelpia.com/viewer/6394468",
   "publish_status": "published",
   "last_error_code": "",
   "session_refresh_status": "updated",
@@ -112,7 +112,8 @@
     105,
     106,
     114,
-    115
+    115,
+    116
   ],
   "unknown_result_episodes": []
 }
