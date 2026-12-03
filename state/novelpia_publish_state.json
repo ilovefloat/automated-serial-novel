@@ -1,9 +1,9 @@
 {
-  "last_success_episode": 116,
-  "last_success_at": "2026-12-02T17:53:41+00:00",
-  "episode_path": "docs/episodes/116.md",
-  "title": "둔덕의 그늘",
-  "published_url": "https://novelpia.com/viewer/6394468",
+  "last_success_episode": 117,
+  "last_success_at": "2026-12-03T19:40:34+00:00",
+  "episode_path": "docs/episodes/117.md",
+  "title": "틈새의 궤도",
+  "published_url": "https://novelpia.com/viewer/6398349",
   "publish_status": "published",
   "last_error_code": "",
   "session_refresh_status": "updated",
@@ -113,7 +113,8 @@
     106,
     114,
     115,
-    116
+    116,
+    117
   ],
   "unknown_result_episodes": []
 }
