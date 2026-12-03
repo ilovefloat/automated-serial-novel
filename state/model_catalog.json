@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T17:51:53.016354+00:00",
+  "checked_at": "2026-12-03T19:32:36.792902+00:00",
   "models": [
     {
       "name": "antigravity-preview-05-2026",
@@ -842,7 +842,7 @@
   "generation_failed_models": [
     {
       "name": "gemini-3.5-flash",
-      "stage": "plan_generation",
+      "stage": "body_generation",
       "status_code": 503,
       "reason": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
       "transient": true
