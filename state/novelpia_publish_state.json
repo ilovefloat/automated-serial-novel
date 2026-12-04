@@ -1,9 +1,9 @@
 {
-  "last_success_episode": 117,
-  "last_success_at": "2026-12-03T19:40:34+00:00",
-  "episode_path": "docs/episodes/117.md",
-  "title": "틈새의 궤도",
-  "published_url": "https://novelpia.com/viewer/6398349",
+  "last_success_episode": 118,
+  "last_success_at": "2026-12-04T18:29:25+00:00",
+  "episode_path": "docs/episodes/118.md",
+  "title": "철망 아래의 소리",
+  "published_url": "https://novelpia.com/viewer/6402294",
   "publish_status": "published",
   "last_error_code": "",
   "session_refresh_status": "updated",
@@ -114,7 +114,8 @@
     114,
     115,
     116,
-    117
+    117,
+    118
   ],
   "unknown_result_episodes": []
 }
