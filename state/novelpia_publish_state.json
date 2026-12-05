@@ -1,9 +1,9 @@
 {
-  "last_success_episode": 118,
-  "last_success_at": "2026-12-04T18:29:25+00:00",
-  "episode_path": "docs/episodes/118.md",
-  "title": "철망 아래의 소리",
-  "published_url": "https://novelpia.com/viewer/6402294",
+  "last_success_episode": 119,
+  "last_success_at": "2026-12-05T18:28:00+00:00",
+  "episode_path": "docs/episodes/119.md",
+  "title": "바닥의 폭",
+  "published_url": "https://novelpia.com/viewer/6405982",
   "publish_status": "published",
   "last_error_code": "",
   "session_refresh_status": "updated",
@@ -115,7 +115,8 @@
     115,
     116,
     117,
-    118
+    118,
+    119
   ],
   "unknown_result_episodes": []
 }
