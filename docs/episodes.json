@@ -726,6 +726,12 @@
       "title": "궤도의 그늘",
       "date": "2026-12-07",
       "file": "episodes/121.md"
+    },
+    {
+      "episode": 122,
+      "title": "프레임 하단",
+      "date": "2026-12-08",
+      "file": "episodes/122.md"
     }
   ]
 }

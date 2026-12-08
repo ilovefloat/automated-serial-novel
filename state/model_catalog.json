@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T23:20:57.499487+00:00",
+  "checked_at": "2026-12-08T21:35:54.360285+00:00",
   "models": [
     {
       "name": "antigravity-preview-05-2026",
@@ -574,6 +574,17 @@
       "output_token_limit": 65536
     },
     {
+      "name": "gemini-nano-banana-3",
+      "display_name": "Nano Banana 3",
+      "supported_actions": [
+        "generateContent",
+        "countTokens",
+        "batchGenerateContent"
+      ],
+      "input_token_limit": 131072,
+      "output_token_limit": 65536
+    },
+    {
       "name": "gemini-omni-1.1-flash",
       "display_name": "Gemini Omni 1.1 Flash",
       "supported_actions": [
@@ -768,6 +779,7 @@
     "gemini-flash-latest",
     "gemini-flash-lite-latest",
     "gemini-nano-banana-2.1",
+    "gemini-nano-banana-3",
     "gemini-omni-1.1-flash",
     "gemini-omni-1.2-flash",
     "gemini-omni-flash-preview",
@@ -822,6 +834,7 @@
     "gemini-flash-latest",
     "gemini-flash-lite-latest",
     "gemini-nano-banana-2.1",
+    "gemini-nano-banana-3",
     "gemini-omni-1.1-flash",
     "gemini-omni-1.2-flash",
     "gemini-omni-flash-preview",
@@ -835,20 +848,11 @@
     "nano-banana-pro-preview"
   ],
   "probe_succeeded_models": [
-    "gemini-3.5-flash",
-    "gemini-3.5-flash-lite"
+    "gemini-3.5-flash"
   ],
   "probe_failed_models": [],
-  "generation_failed_models": [
-    {
-      "name": "gemini-3.5-flash",
-      "stage": "body_generation",
-      "status_code": "UNKNOWN",
-      "reason": "본문이 계획과 실질적으로 무관합니다: 계획의 필수 인물이 한 명도 본문에 등장하지 않음",
-      "transient": false
-    }
-  ],
-  "selected_model": "gemini-3.5-flash-lite",
+  "generation_failed_models": [],
+  "selected_model": "gemini-3.5-flash",
   "selection_priority": [
     "gemini-3.5-flash",
     "gemini-3.5-flash-lite",
@@ -1428,6 +1432,17 @@
         "batchGenerateContent"
       ],
       "input_token_limit": 65536,
+      "output_token_limit": 65536
+    },
+    {
+      "name": "gemini-nano-banana-3",
+      "display_name": "Nano Banana 3",
+      "supported_actions": [
+        "generateContent",
+        "countTokens",
+        "batchGenerateContent"
+      ],
+      "input_token_limit": 131072,
       "output_token_limit": 65536
     },
     {
