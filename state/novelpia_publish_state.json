@@ -1,9 +1,9 @@
 {
-  "last_success_episode": 121,
-  "last_success_at": "2026-12-07T23:26:08+00:00",
-  "episode_path": "docs/episodes/121.md",
-  "title": "궤도의 그늘",
-  "published_url": "https://novelpia.com/viewer/6414177",
+  "last_success_episode": 122,
+  "last_success_at": "2026-12-08T21:38:25+00:00",
+  "episode_path": "docs/episodes/122.md",
+  "title": "프레임 하단",
+  "published_url": "https://novelpia.com/viewer/6418034",
   "publish_status": "published",
   "last_error_code": "",
   "session_refresh_status": "updated",
@@ -118,7 +118,8 @@
     118,
     119,
     120,
-    121
+    121,
+    122
   ],
   "unknown_result_episodes": []
 }
