@@ -1,9 +1,9 @@
 {
-  "last_success_episode": 122,
-  "last_success_at": "2026-12-08T21:38:25+00:00",
-  "episode_path": "docs/episodes/122.md",
-  "title": "프레임 하단",
-  "published_url": "https://novelpia.com/viewer/6418034",
+  "last_success_episode": 123,
+  "last_success_at": "2026-12-09T17:01:16+00:00",
+  "episode_path": "docs/episodes/123.md",
+  "title": "랙 하부의 진동",
+  "published_url": "https://novelpia.com/viewer/6421698",
   "publish_status": "published",
   "last_error_code": "",
   "session_refresh_status": "updated",
@@ -119,7 +119,8 @@
     119,
     120,
     121,
-    122
+    122,
+    123
   ],
   "unknown_result_episodes": []
 }
