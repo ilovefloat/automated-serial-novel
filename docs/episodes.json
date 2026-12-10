@@ -738,6 +738,12 @@
       "title": "랙 하부의 진동",
       "date": "2026-12-09",
       "file": "episodes/123.md"
+    },
+    {
+      "episode": 124,
+      "title": "타임아웃의 틈새",
+      "date": "2026-12-10",
+      "file": "episodes/124.md"
     }
   ]
 }

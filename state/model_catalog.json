@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T16:57:53.443622+00:00",
+  "checked_at": "2026-12-10T18:29:44.035824+00:00",
   "models": [
     {
       "name": "antigravity-preview-05-2026",
@@ -648,6 +648,25 @@
       "output_token_limit": 65536
     },
     {
+      "name": "gemini-transcribe-1",
+      "display_name": "Gemini Transcribe 1",
+      "supported_actions": [
+        "generateContent",
+        "countTokens"
+      ],
+      "input_token_limit": 1048576,
+      "output_token_limit": 262144
+    },
+    {
+      "name": "gemini-transcribe-live-1",
+      "display_name": "Gemini Transcribe Live 1",
+      "supported_actions": [
+        "bidiGenerateContent"
+      ],
+      "input_token_limit": 32768,
+      "output_token_limit": 8192
+    },
+    {
       "name": "gemma-4-26b-a4b-it",
       "display_name": "Gemma 4 26B A4B IT",
       "supported_actions": [
@@ -786,6 +805,8 @@
     "gemini-pro-latest",
     "gemini-robotics-er-2-preview",
     "gemini-robotics-er-2-streaming-preview",
+    "gemini-transcribe-1",
+    "gemini-transcribe-live-1",
     "gemma-4-26b-a4b-it",
     "gemma-4-31b-it",
     "genie-4",
@@ -840,6 +861,7 @@
     "gemini-omni-flash-preview",
     "gemini-pro-latest",
     "gemini-robotics-er-2-preview",
+    "gemini-transcribe-1",
     "gemma-4-26b-a4b-it",
     "gemma-4-31b-it",
     "lyria-3-clip-preview",
@@ -1507,6 +1529,25 @@
       ],
       "input_token_limit": 131072,
       "output_token_limit": 65536
+    },
+    {
+      "name": "gemini-transcribe-1",
+      "display_name": "Gemini Transcribe 1",
+      "supported_actions": [
+        "generateContent",
+        "countTokens"
+      ],
+      "input_token_limit": 1048576,
+      "output_token_limit": 262144
+    },
+    {
+      "name": "gemini-transcribe-live-1",
+      "display_name": "Gemini Transcribe Live 1",
+      "supported_actions": [
+        "bidiGenerateContent"
+      ],
+      "input_token_limit": 32768,
+      "output_token_limit": 8192
     },
     {
       "name": "gemma-4-26b-a4b-it",
