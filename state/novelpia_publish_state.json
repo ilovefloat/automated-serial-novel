@@ -1,9 +1,9 @@
 {
-  "last_success_episode": 123,
-  "last_success_at": "2026-12-09T17:01:16+00:00",
-  "episode_path": "docs/episodes/123.md",
-  "title": "랙 하부의 진동",
-  "published_url": "https://novelpia.com/viewer/6421698",
+  "last_success_episode": 124,
+  "last_success_at": "2026-12-10T18:46:17+00:00",
+  "episode_path": "docs/episodes/124.md",
+  "title": "타임아웃의 틈새",
+  "published_url": "https://novelpia.com/viewer/6425718",
   "publish_status": "published",
   "last_error_code": "",
   "session_refresh_status": "updated",
@@ -120,7 +120,8 @@
     120,
     121,
     122,
-    123
+    123,
+    124
   ],
   "unknown_result_episodes": []
 }
