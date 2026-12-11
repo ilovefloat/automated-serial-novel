@@ -1,9 +1,9 @@
 {
-  "last_success_episode": 124,
-  "last_success_at": "2026-12-10T18:46:17+00:00",
-  "episode_path": "docs/episodes/124.md",
-  "title": "타임아웃의 틈새",
-  "published_url": "https://novelpia.com/viewer/6425718",
+  "last_success_episode": 125,
+  "last_success_at": "2026-12-11T19:49:13+00:00",
+  "episode_path": "docs/episodes/125.md",
+  "title": "깊은 앵커",
+  "published_url": "https://novelpia.com/viewer/6429598",
   "publish_status": "published",
   "last_error_code": "",
   "session_refresh_status": "updated",
@@ -121,7 +121,8 @@
     121,
     122,
     123,
-    124
+    124,
+    125
   ],
   "unknown_result_episodes": []
 }
