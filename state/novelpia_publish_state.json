@@ -1,9 +1,9 @@
 {
-  "last_success_episode": 125,
-  "last_success_at": "2026-12-11T19:49:13+00:00",
-  "episode_path": "docs/episodes/125.md",
-  "title": "깊은 앵커",
-  "published_url": "https://novelpia.com/viewer/6429598",
+  "last_success_episode": 126,
+  "last_success_at": "2026-12-12T18:32:45+00:00",
+  "episode_path": "docs/episodes/126.md",
+  "title": "하강 셔터의 틈새",
+  "published_url": "https://novelpia.com/viewer/6433551",
   "publish_status": "published",
   "last_error_code": "",
   "session_refresh_status": "updated",
@@ -122,7 +122,8 @@
     122,
     123,
     124,
-    125
+    125,
+    126
   ],
   "unknown_result_episodes": []
 }
