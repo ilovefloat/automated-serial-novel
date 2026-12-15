@@ -1,9 +1,9 @@
 {
-  "last_success_episode": 128,
-  "last_success_at": "2026-12-14T19:37:22+00:00",
-  "episode_path": "docs/episodes/128.md",
-  "title": "뼈대의 그늘",
-  "published_url": "https://novelpia.com/viewer/6442482",
+  "last_success_episode": 129,
+  "last_success_at": "2026-12-15T16:39:40+00:00",
+  "episode_path": "docs/episodes/129.md",
+  "title": "경광등의 궤적",
+  "published_url": "https://novelpia.com/viewer/6446969",
   "publish_status": "published",
   "last_error_code": "",
   "session_refresh_status": "updated",
@@ -125,7 +125,8 @@
     125,
     126,
     127,
-    128
+    128,
+    129
   ],
   "unknown_result_episodes": []
 }
