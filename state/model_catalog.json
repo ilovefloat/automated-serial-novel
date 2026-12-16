@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-15T16:27:51.554230+00:00",
+  "checked_at": "2026-12-16T19:41:03.629987+00:00",
   "models": [
     {
       "name": "antigravity-preview-05-2026",
@@ -503,6 +503,15 @@
       "output_token_limit": 1
     },
     {
+      "name": "gemini-decision-2",
+      "display_name": "Gemini Decision 2",
+      "supported_actions": [
+        "createDecision"
+      ],
+      "input_token_limit": 262144,
+      "output_token_limit": 1
+    },
+    {
       "name": "gemini-embedding-001",
       "display_name": "Gemini Embedding 001",
       "supported_actions": [
@@ -559,6 +568,20 @@
         "createCachedContent",
         "batchGenerateContent"
       ],
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536
+    },
+    {
+      "name": "gemini-live-1",
+      "display_name": "Gemini Live 1",
+      "supported_actions": [],
+      "input_token_limit": 131072,
+      "output_token_limit": 65536
+    },
+    {
+      "name": "gemini-live-duplex-1",
+      "display_name": "Gemini Live Duplex 1",
+      "supported_actions": [],
       "input_token_limit": 1048576,
       "output_token_limit": 65536
     },
@@ -724,10 +747,11 @@
       "output_token_limit": 65536
     },
     {
-      "name": "lyria-realtime-exp",
-      "display_name": "Lyria Realtime Experimental",
+      "name": "lyria-4",
+      "display_name": "Lyria 4",
       "supported_actions": [
-        "bidiGenerateMusic"
+        "generateContent",
+        "countTokens"
       ],
       "input_token_limit": 1048576,
       "output_token_limit": 65536
@@ -792,11 +816,14 @@
     "gemini-4-live-translate",
     "gemini-4-neon",
     "gemini-decision-1",
+    "gemini-decision-2",
     "gemini-embedding-001",
     "gemini-embedding-2",
     "gemini-embedding-2-preview",
     "gemini-flash-latest",
     "gemini-flash-lite-latest",
+    "gemini-live-1",
+    "gemini-live-duplex-1",
     "gemini-nano-banana-2.1",
     "gemini-nano-banana-3",
     "gemini-omni-1.1-flash",
@@ -813,7 +840,7 @@
     "lyria-3-clip-preview",
     "lyria-3-pro-preview",
     "lyria-3.5",
-    "lyria-realtime-exp",
+    "lyria-4",
     "nano-banana-pro-preview"
   ],
   "generate_content_models": [
@@ -867,6 +894,7 @@
     "lyria-3-clip-preview",
     "lyria-3-pro-preview",
     "lyria-3.5",
+    "lyria-4",
     "nano-banana-pro-preview"
   ],
   "probe_succeeded_models": [
@@ -1386,6 +1414,15 @@
       "output_token_limit": 1
     },
     {
+      "name": "gemini-decision-2",
+      "display_name": "Gemini Decision 2",
+      "supported_actions": [
+        "createDecision"
+      ],
+      "input_token_limit": 262144,
+      "output_token_limit": 1
+    },
+    {
       "name": "gemini-embedding-001",
       "display_name": "Gemini Embedding 001",
       "supported_actions": [
@@ -1442,6 +1479,20 @@
         "createCachedContent",
         "batchGenerateContent"
       ],
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536
+    },
+    {
+      "name": "gemini-live-1",
+      "display_name": "Gemini Live 1",
+      "supported_actions": [],
+      "input_token_limit": 131072,
+      "output_token_limit": 65536
+    },
+    {
+      "name": "gemini-live-duplex-1",
+      "display_name": "Gemini Live Duplex 1",
+      "supported_actions": [],
       "input_token_limit": 1048576,
       "output_token_limit": 65536
     },
@@ -1607,10 +1658,11 @@
       "output_token_limit": 65536
     },
     {
-      "name": "lyria-realtime-exp",
-      "display_name": "Lyria Realtime Experimental",
+      "name": "lyria-4",
+      "display_name": "Lyria 4",
       "supported_actions": [
-        "bidiGenerateMusic"
+        "generateContent",
+        "countTokens"
       ],
       "input_token_limit": 1048576,
       "output_token_limit": 65536
