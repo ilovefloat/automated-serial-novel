@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T16:06:15.480078+00:00",
+  "checked_at": "2026-12-18T15:58:30.359585+00:00",
   "models": [
     {
       "name": "antigravity-preview-05-2026",
@@ -454,6 +454,17 @@
       "output_token_limit": 32768
     },
     {
+      "name": "gemini-4-helium",
+      "display_name": "Gemini 4 Helium",
+      "supported_actions": [
+        "generateContent",
+        "countTokens",
+        "batchGenerateContent"
+      ],
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536
+    },
+    {
       "name": "gemini-4-hydrogen",
       "display_name": "Gemini 4 Hydrogen",
       "supported_actions": [
@@ -566,6 +577,17 @@
         "generateContent",
         "countTokens",
         "createCachedContent",
+        "batchGenerateContent"
+      ],
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536
+    },
+    {
+      "name": "gemini-helium",
+      "display_name": "Gemini Helium",
+      "supported_actions": [
+        "generateContent",
+        "countTokens",
         "batchGenerateContent"
       ],
       "input_token_limit": 1048576,
@@ -811,6 +833,7 @@
     "gemini-3.8-live-extended-thinking",
     "gemini-4-argon",
     "gemini-4-carbon",
+    "gemini-4-helium",
     "gemini-4-hydrogen",
     "gemini-4-live",
     "gemini-4-live-translate",
@@ -822,6 +845,7 @@
     "gemini-embedding-2-preview",
     "gemini-flash-latest",
     "gemini-flash-lite-latest",
+    "gemini-helium",
     "gemini-live-1",
     "gemini-live-duplex-1",
     "gemini-nano-banana-2.1",
@@ -877,10 +901,12 @@
     "gemini-3.8-flash-tts",
     "gemini-4-argon",
     "gemini-4-carbon",
+    "gemini-4-helium",
     "gemini-4-hydrogen",
     "gemini-4-neon",
     "gemini-flash-latest",
     "gemini-flash-lite-latest",
+    "gemini-helium",
     "gemini-nano-banana-2.1",
     "gemini-nano-banana-3",
     "gemini-omni-1.1-flash",
@@ -898,11 +924,28 @@
     "nano-banana-pro-preview"
   ],
   "probe_succeeded_models": [
-    "gemini-3.5-flash"
+    "gemini-3.5-flash",
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite"
   ],
   "probe_failed_models": [],
-  "generation_failed_models": [],
-  "selected_model": "gemini-3.5-flash",
+  "generation_failed_models": [
+    {
+      "name": "gemini-3.5-flash",
+      "stage": "plan_generation",
+      "status_code": 503,
+      "reason": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "transient": true
+    },
+    {
+      "name": "gemini-3.5-flash-lite",
+      "stage": "plan_generation",
+      "status_code": 503,
+      "reason": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+      "transient": true
+    }
+  ],
+  "selected_model": "gemini-3.1-flash-lite",
   "selection_priority": [
     "gemini-3.5-flash",
     "gemini-3.5-flash-lite",
@@ -1365,6 +1408,17 @@
       "output_token_limit": 32768
     },
     {
+      "name": "gemini-4-helium",
+      "display_name": "Gemini 4 Helium",
+      "supported_actions": [
+        "generateContent",
+        "countTokens",
+        "batchGenerateContent"
+      ],
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536
+    },
+    {
       "name": "gemini-4-hydrogen",
       "display_name": "Gemini 4 Hydrogen",
       "supported_actions": [
@@ -1477,6 +1531,17 @@
         "generateContent",
         "countTokens",
         "createCachedContent",
+        "batchGenerateContent"
+      ],
+      "input_token_limit": 1048576,
+      "output_token_limit": 65536
+    },
+    {
+      "name": "gemini-helium",
+      "display_name": "Gemini Helium",
+      "supported_actions": [
+        "generateContent",
+        "countTokens",
         "batchGenerateContent"
       ],
       "input_token_limit": 1048576,
