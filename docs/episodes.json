@@ -870,6 +870,12 @@
       "title": "파렛트 아래",
       "date": "2026-12-31",
       "file": "episodes/145.md"
+    },
+    {
+      "episode": 146,
+      "title": "그림자 구간",
+      "date": "2027-01-01",
+      "file": "episodes/146.md"
     }
   ]
 }
