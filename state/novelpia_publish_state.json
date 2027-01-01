@@ -1,11 +1,11 @@
 {
-  "last_success_episode": 129,
-  "last_success_at": "2026-12-15T16:39:40+00:00",
-  "episode_path": "docs/episodes/129.md",
-  "title": "경광등의 궤적",
-  "published_url": "https://novelpia.com/viewer/6446969",
-  "publish_status": "failed",
-  "last_error_code": "NOVELPIA_EDITOR_UNAVAILABLE",
+  "last_success_episode": 146,
+  "last_success_at": "2027-01-01T17:51:09+00:00",
+  "episode_path": "docs/episodes/146.md",
+  "title": "그림자 구간",
+  "published_url": "https://novelpia.com/viewer/6532041",
+  "publish_status": "published",
+  "last_error_code": "",
   "session_refresh_status": "updated",
   "published_episodes": [
     1,
@@ -126,7 +126,8 @@
     126,
     127,
     128,
-    129
+    129,
+    146
   ],
   "unknown_result_episodes": []
 }
