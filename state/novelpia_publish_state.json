@@ -4,8 +4,8 @@
   "episode_path": "docs/episodes/146.md",
   "title": "그림자 구간",
   "published_url": "https://novelpia.com/viewer/6532041",
-  "publish_status": "published",
-  "last_error_code": "",
+  "publish_status": "failed",
+  "last_error_code": "NOVELPIA_EDITOR_UNAVAILABLE",
   "session_refresh_status": "updated",
   "published_episodes": [
     1,
