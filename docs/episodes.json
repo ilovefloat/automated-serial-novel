@@ -876,6 +876,12 @@
       "title": "그림자 구간",
       "date": "2027-01-01",
       "file": "episodes/146.md"
+    },
+    {
+      "episode": 147,
+      "title": "축대 안쪽",
+      "date": "2027-01-02",
+      "file": "episodes/147.md"
     }
   ]
 }
